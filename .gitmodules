@@ -1,3 +1,6 @@
 [submodule "Dependencies/eigen"]
 	path = Dependencies/eigen
-	url = https://gitlab.com/libeigen/eigen
+	url = https://github.com/ouroboros-audio/eigen
+	branch = master
+	upstream-url = https://gitlab.com/libeigen/eigen
+	upstream-branch = master
